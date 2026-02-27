@@ -3,7 +3,7 @@ requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "talkito"
+name = "iflow-mcp_robdmac-talkito"
 dynamic = ["version", "readme"]
 description = "Universal TTS wrapper and voice interaction library for command-line programs"
 requires-python = ">=3.10"
